@@ -385,3 +385,5 @@ st.write(df.isnull().sum())
 
 st.subheader('Cantidad de registros')
 st.write(len(df))
+
+df.to_csv("base_datos_limpia.csv", index=False)
